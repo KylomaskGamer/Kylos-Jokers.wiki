@@ -3,7 +3,7 @@ Beating Gold Stake is a hard challenge. If you got the mod, then this can help. 
 Before anything, this guide was made for gold stake Checkered deck. Anywaysssss
 There is 5 jokers you want to get.
 
-1. Tsunami (Optional, but useful. if you got anything that gives retriggers, good for you)
+1. Tsunami OR KylomaskGamer
 2. Jimbob OR Jolly Jimbob
 3. Silly OR Wonky Jimbob
 4. Blueprint or Brainstorm, it should aim at
